@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kiwify do Zero | Guilherme</title>
+<meta name="description" content="Aprenda os fundamentos para criar, estruturar e começar a divulgar produtos digitais na Kiwify.">
+<style>
+:root{
+  --bg:#06100a;--surface:#0b1a10;--surface2:#102519;--green:#35e27b;
+  --green2:#16b85a;--white:#f5fff8;--muted:#a9b8ae;--line:rgba(255,255,255,.09);
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:radial-gradient(circle at 50% -15%,rgba(53,226,123,.18),transparent 38%),var(--bg);color:var(--white);line-height:1.6}
+a{text-decoration:none;color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+nav{position:sticky;top:0;z-index:20;background:rgba(6,16,10,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between}.logo{font-weight:950;letter-spacing:-.5px}.logo span{color:var(--green)}
+.nav a{padding:10px 17px;border:1px solid rgba(53,226,123,.35);border-radius:999px;color:var(--green);font-weight:800;font-size:14px}
+.hero{padding:95px 0 85px;text-align:center}.badge{display:inline-block;padding:7px 13px;border-radius:999px;border:1px solid rgba(53,226,123,.35);background:rgba(53,226,123,.08);color:var(--green);font-size:12px;font-weight:900;letter-spacing:.5px}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.02;letter-spacing:-3px;max-width:950px;margin:22px auto}.green{color:var(--green)}
+.hero p{max-width:760px;margin:auto;color:var(--muted);font-size:19px}.cta{display:inline-block;margin-top:30px;padding:17px 28px;border-radius:12px;background:linear-gradient(135deg,var(--green),var(--green2));color:#041008;font-weight:950;box-shadow:0 15px 40px rgba(53,226,123,.17);transition:.2s}.cta:hover{transform:translateY(-2px);box-shadow:0 18px 48px rgba(53,226,123,.28)}
+.note{display:block;color:#75847a;font-size:12px;margin-top:11px}
+section{padding:82px 0}.dark{background:rgba(255,255,255,.018);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.title{text-align:center;max-width:760px;margin:0 auto 42px}.title h2{font-size:clamp(31px,5vw,48px);line-height:1.08;letter-spacing:-1.5px;margin:0 0 12px}.title p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--line);border-radius:18px;padding:25px}.card h3{margin:0 0 8px;font-size:19px}.card p{color:var(--muted);margin:0;font-size:15px}.num{color:var(--green);font-weight:950;font-size:13px;margin-bottom:14px}
+.steps{max-width:850px;margin:auto;display:grid;gap:14px}.step{display:flex;gap:18px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:21px}.circle{min-width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#041008;font-weight:950}.step h3{margin:0 0 4px}.step p{margin:0;color:var(--muted)}
+.modules{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;max-width:900px;margin:auto}.module{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:21px}.module strong{color:var(--green);font-size:13px}.module h3{margin:5px 0}.module p{color:var(--muted);margin:0}
+.offer{max-width:760px;margin:auto;text-align:center;padding:40px;background:linear-gradient(180deg,#11291b,#09170e);border:1px solid rgba(53,226,123,.3);border-radius:24px}.offer h2{font-size:34px;margin:10px 0}.price{font-size:28px;color:var(--green);font-weight:950;margin:18px 0}.offer ul{list-style:none;text-align:left;max-width:520px;margin:25px auto;padding:0}.offer li{padding:9px 0;border-bottom:1px solid var(--line)}.offer li:before{content:"✓";color:var(--green);font-weight:950;margin-right:10px}
+.faq{max-width:850px;margin:auto}.faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:10px 0}.faq summary{cursor:pointer;font-weight:850}.faq p{color:var(--muted);margin:12px 0 0}
+.final{text-align:center;padding:100px 0}.final h2{font-size:clamp(35px,6vw,58px);line-height:1.04;max-width:800px;margin:auto}
+footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:#718077;font-size:12px}
+@media(max-width:760px){.grid,.modules{grid-template-columns:1fr}.hero{padding-top:65px}h1{letter-spacing:-2px}.nav a{font-size:12px}.offer{padding:28px 20px}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap nav">
+  <div class="logo">KIWIFY <span>DO ZERO</span></div>
+  <a href="https://pay.kiwify.com.br/3alBn1p">QUERO COMEÇAR</a>
+</div></nav>
+
+<header class="hero">
+<div class="wrap">
+  <span class="badge">PARA QUEM ESTÁ COMEÇANDO</span>
+  <h1>Aprenda a entrar no mundo dos produtos digitais <span class="green">do zero.</span></h1>
+  <p>Entenda os fundamentos para criar, estruturar e começar a divulgar seu próprio produto na Kiwify — com um caminho organizado e fácil de acompanhar.</p>
+  <a class="cta" href="https://pay.kiwify.com.br/3alBn1p">QUERO APRENDER AGORA →</a>
+  <span class="note">Pagamento e acesso pelo checkout da Kiwify.</span>
+</div>
+</header>
+
+<section><div class="wrap">
+<div class="title"><h2>Você sabe que quer começar. Mas não sabe <span class="green">por onde.</span></h2><p>Quando tudo parece complicado, o primeiro passo é entender o processo.</p></div>
+<div class="grid">
+  <div class="card"><div class="num">01 — COMEÇO</div><h3>“O que eu vendo?”</h3><p>Entenda como transformar uma ideia ou conhecimento em uma proposta de produto digital.</p></div>
+  <div class="card"><div class="num">02 — ESTRUTURA</div><h3>“Como eu monto isso?”</h3><p>Conheça os elementos que ajudam a organizar conteúdo, oferta e experiência do comprador.</p></div>
+  <div class="card"><div class="num">03 — AÇÃO</div><h3>“Como eu começo?”</h3><p>Veja os próximos passos para colocar o projeto em movimento e aprender com a prática.</p></div>
+</div></div></section>
+
+<section class="dark"><div class="wrap">
+<div class="title"><h2>A solução: um caminho mais <span class="green">claro</span></h2><p>O Kiwify do Zero foi pensado para organizar os fundamentos em uma sequência compreensível para iniciantes.</p></div>
+<div class="steps">
+  <div class="step"><div class="circle">1</div><div><h3>IDENTIFICAR</h3><p>Defina o que você quer ensinar e para quem sua solução faz sentido.</p></div></div>
+  <div class="step"><div class="circle">2</div><div><h3>ESTRUTURAR</h3><p>Organize conteúdo, produto e oferta antes de colocar tudo no ar.</p></div></div>
+  <div class="step"><div class="circle">3</div><div><h3>APLICAR</h3><p>Transforme o planejamento em ações práticas e coloque seu projeto para funcionar.</p></div></div>
+  <div class="step"><div class="circle">4</div><div><h3>ACOMPANHAR</h3><p>Observe o que acontece, aprenda com os dados disponíveis e melhore continuamente.</p></div></div>
+</div></div></section>
+
+<section><div class="wrap">
+<div class="title"><h2>O que você vai aprender</h2><p>Conteúdos focados nos fundamentos de quem quer começar na Kiwify.</p></div>
+<div class="grid">
+  <div class="card"><h3>Criação de produtos</h3><p>Como pensar e estruturar uma ideia de produto digital.</p></div>
+  <div class="card"><h3>Oferta</h3><p>Como apresentar sua solução de maneira clara e objetiva.</p></div>
+  <div class="card"><h3>Organização</h3><p>Como transformar uma ideia solta em um projeto com etapas.</p></div>
+  <div class="card"><h3>Divulgação</h3><p>Conheça possibilidades para apresentar seu produto ao público.</p></div>
+  <div class="card"><h3>Primeiros passos na Kiwify</h3><p>Entenda a lógica da plataforma e o papel dela na sua operação.</p></div>
+  <div class="card"><h3>Melhoria contínua</h3><p>Aprenda a observar o processo e identificar pontos que podem ser aprimorados.</p></div>
+</div></div></section>
+
+<section class="dark"><div class="wrap">
+<div class="title"><h2>Benefícios de aprender com uma estrutura</h2></div>
+<div class="grid">
+  <div class="card"><h3>Mais clareza</h3><p>Saiba quais são os próximos passos em vez de tentar fazer tudo ao mesmo tempo.</p></div>
+  <div class="card"><h3>Mais organização</h3><p>Tenha uma visão geral do processo de criação e apresentação de um produto.</p></div>
+  <div class="card"><h3>Mais autonomia</h3><p>Desenvolva conhecimento para tomar suas próprias decisões no projeto.</p></div>
+</div></div></section>
+
+<section><div class="wrap">
+<div class="title"><h2>Para quem é o Kiwify do Zero?</h2><p>Especialmente para quem está nos primeiros passos.</p></div>
+<div class="grid">
+  <div class="card"><h3>Iniciantes</h3><p>Para quem nunca criou um produto digital e quer começar entendendo o básico.</p></div>
+  <div class="card"><h3>Criadores</h3><p>Para quem tem uma habilidade ou conhecimento e quer explorar a criação de um produto.</p></div>
+  <div class="card"><h3>Quem quer organização</h3><p>Para quem já pesquisou sobre o assunto, mas ainda não conseguiu montar um caminho.</p></div>
+</div>
+<div class="title" style="margin-top:55px"><h2>Para quem <span class="green">não</span> é?</h2><p>Não é indicado para quem procura dinheiro fácil, resultados garantidos ou fórmulas mágicas. O objetivo é ensinar fundamentos e organização.</p></div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+<div class="title"><h2>Conteúdo do curso</h2><p>Os nomes e detalhes abaixo devem ser substituídos pelos módulos reais antes da publicação.</p></div>
+<div class="modules">
+  <div class="module"><strong>MÓDULO 01</strong><h3>[NOME DO MÓDULO]</h3><p>[DESCRIÇÃO REAL DO MÓDULO]</p></div>
+  <div class="module"><strong>MÓDULO 02</strong><h3>[NOME DO MÓDULO]</h3><p>[DESCRIÇÃO REAL DO MÓDULO]</p></div>
+  <div class="module"><strong>MÓDULO 03</strong><h3>[NOME DO MÓDULO]</h3><p>[DESCRIÇÃO REAL DO MÓDULO]</p></div>
+  <div class="module"><strong>MÓDULO 04</strong><h3>[NOME DO MÓDULO]</h3><p>[DESCRIÇÃO REAL DO MÓDULO]</p></div>
+</div></div></section>
+
+<section><div class="wrap">
+<div class="title"><h2>Bônus</h2><p>Adicione somente bônus que realmente façam parte da oferta.</p></div>
+<div class="card" style="max-width:800px;margin:auto;text-align:center"><h3>[NOME DO BÔNUS]</h3><p>[DESCRIÇÃO DO BÔNUS]</p></div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+<div class="title"><h2>O que alunos estão dizendo</h2><p>Use somente depoimentos reais e autorizados.</p></div>
+<div class="grid">
+  <div class="card"><h3>“[DEPOIMENTO REAL DO ALUNO]”</h3><p>[NOME — se autorizado]</p></div>
+  <div class="card"><h3>“[DEPOIMENTO REAL DO ALUNO]”</h3><p>[NOME — se autorizado]</p></div>
+  <div class="card"><h3>“[DEPOIMENTO REAL DO ALUNO]”</h3><p>[NOME — se autorizado]</p></div>
+</div></div></section>
+
+<section id="oferta"><div class="wrap">
+<div class="title"><h2>Seu próximo passo começa aqui</h2><p>Veja exatamente o que está incluído antes de finalizar sua compra.</p></div>
+<div class="offer">
+  <span class="badge">KIWIFY DO ZERO</span>
+  <h2>O que você recebe</h2>
+  <ul>
+    <li>Curso: Kiwify do Zero</li>
+    <li>[NÚMERO DE MÓDULOS] módulos</li>
+    <li>[BÔNUS, SE HOUVER]</li>
+    <li>[MATERIAL EXTRA, SE HOUVER]</li>
+  </ul>
+  <div class="price">[PREÇO]</div>
+  <p style="color:var(--muted)">[CONDIÇÃO DE PAGAMENTO]</p>
+  <a class="cta" href="https://pay.kiwify.com.br/3alBn1p">QUERO TER ACESSO AO CURSO →</a>
+  <span class="note">Confira as condições finais diretamente no checkout.</span>
+</div></div></section>
+
+<section><div class="wrap">
+<div class="title"><h2>Garantia</h2><p><strong>[GARANTIA A DEFINIR]</strong><br>Não publique uma política de garantia até confirmar as condições reais da oferta.</p></div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+<div class="title"><h2>Perguntas frequentes</h2></div>
+<div class="faq">
+<details><summary>Para quem é o curso?</summary><p>Para iniciantes que querem entender os fundamentos da criação e organização de produtos digitais na Kiwify.</p></details>
+<details><summary>Preciso ter experiência?</summary><p>Não. O conteúdo foi pensado para quem está começando, dentro do que é efetivamente ensinado no curso.</p></details>
+<details><summary>Posso começar do zero?</summary><p>Sim. A proposta é apresentar os fundamentos desde as primeiras etapas.</p></details>
+<details><summary>Como receberei acesso?</summary><p>O acesso é disponibilizado pela estrutura da Kiwify após a confirmação da compra.</p></details>
+<details><summary>Quanto tempo tenho para assistir?</summary><p>[INFORMAR PRAZO REAL DE ACESSO]</p></details>
+<details><summary>O curso funciona pelo celular?</summary><p>O acesso depende da plataforma e das condições do produto. Confirme as informações exibidas no checkout.</p></details>
+<details><summary>O que está incluído?</summary><p>Curso, [NÚMERO DE MÓDULOS], [BÔNUS] e [MATERIAIS EXTRAS], conforme a oferta real.</p></details>
+<details><summary>Existe garantia?</summary><p>[INFORMAR GARANTIA REAL]</p></details>
+<details><summary>Como funciona o pagamento?</summary><p>O pagamento é processado pelo checkout da Kiwify. As opções disponíveis aparecem no momento da compra.</p></details>
+</div></div></section>
+
+<section class="final"><div class="wrap">
+<h2>Comece a transformar sua ideia em um projeto de verdade.</h2>
+<p style="max-width:680px;margin:18px auto;color:var(--muted)">Aprenda os fundamentos, organize seus primeiros passos e construa conhecimento para evoluir no mercado de produtos digitais.</p>
+<a class="cta" href="https://pay.kiwify.com.br/3alBn1p">COMECE AGORA →</a>
+</div></section>
+
+<footer><div class="wrap">© 2026 Guilherme • Kiwify do Zero</div></footer>
+</body>
+</html>
